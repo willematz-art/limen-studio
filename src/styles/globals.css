@@ -1,0 +1,194 @@
+@import 'tailwindcss';
+
+@theme {
+  /* === Colors — signature palette === */
+  --color-ink: #0a0a0a;
+  --color-paper: #f5f3ee;
+  --color-surface: #141414;
+  --color-surface-elevated: #1c1c1c;
+  --color-border: #262626;
+  --color-border-subtle: #1a1a1a;
+  --color-text: #f5f3ee;
+  --color-text-muted: #8b8b8b;
+  --color-text-subtle: #525252;
+
+  /* Signature accent — chromatic orange (like dusk light) */
+  --color-accent: #ff5e2b;
+  --color-accent-soft: #ff8a64;
+  --color-accent-glow: rgba(255, 94, 43, 0.15);
+
+  /* Semantic */
+  --color-success: #22c55e;
+  --color-warning: #f59e0b;
+
+  /* === Typography === */
+  --font-display: 'GT Sectra', 'Editorial New', 'Playfair Display', serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', 'SF Mono', 'Consolas', monospace;
+
+  /* Modular scale ratio: 1.333 (Perfect Fourth) */
+  --font-size-xs: 0.75rem;     /*  12 */
+  --font-size-sm: 0.875rem;    /*  14 */
+  --font-size-base: 1rem;      /*  16 */
+  --font-size-md: 1.125rem;    /*  18 */
+  --font-size-lg: 1.333rem;    /*  21 */
+  --font-size-xl: 1.777rem;    /*  28 */
+  --font-size-2xl: 2.369rem;   /*  38 */
+  --font-size-3xl: 3.157rem;   /*  51 */
+  --font-size-4xl: 4.209rem;   /*  67 */
+  --font-size-5xl: 5.61rem;    /*  90 */
+  --font-size-display: 7.478rem; /* 120 */
+
+  /* === Spacing === */
+  --spacing-section-sm: 4rem;
+  --spacing-section: 6rem;
+  --spacing-section-lg: 9rem;
+  --spacing-section-xl: 12rem;
+
+  /* === Radii === */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* === Motion === */
+  --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
+  --ease-in-out-quart: cubic-bezier(0.76, 0, 0.24, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* === Shadows === */
+  --shadow-subtle: 0 1px 3px rgba(0, 0, 0, 0.3);
+  --shadow-elevated: 0 10px 40px rgba(0, 0, 0, 0.4);
+  --shadow-glow: 0 0 40px var(--color-accent-glow);
+}
+
+/* === Reset and base === */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+body {
+  background: var(--color-ink);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  line-height: 1.6;
+  font-feature-settings: 'ss01', 'ss02', 'cv01', 'cv11';
+  overflow-x: hidden;
+}
+
+/* Disable animations if user prefers reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Selection */
+::selection {
+  background: var(--color-accent);
+  color: var(--color-ink);
+}
+
+/* Focus visible (accessibility) */
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 4px;
+  border-radius: 2px;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-ink);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-surface-elevated);
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-border);
+}
+
+/* === Typography utilities === */
+.text-display {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: -0.04em;
+  line-height: 0.95;
+}
+.text-heading {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: -0.025em;
+  line-height: 1.05;
+}
+.text-body {
+  font-family: var(--font-body);
+  line-height: 1.6;
+}
+.text-mono {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* === Layout utilities === */
+.container-sm { max-width: 720px; margin-inline: auto; padding-inline: 1.5rem; }
+.container-md { max-width: 1024px; margin-inline: auto; padding-inline: 1.5rem; }
+.container-lg { max-width: 1440px; margin-inline: auto; padding-inline: 1.5rem; }
+
+/* === Hover magnetic link effect === */
+.link-magnetic {
+  position: relative;
+  display: inline-block;
+  transition: transform 0.4s var(--ease-out-quart);
+}
+.link-magnetic::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -2px;
+  height: 1px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.4s var(--ease-out-quart);
+}
+.link-magnetic:hover::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+/* === Noise texture overlay === */
+.noise-overlay::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.025;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' /%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' /%3E%3C/svg%3E");
+  mix-blend-mode: overlay;
+}
