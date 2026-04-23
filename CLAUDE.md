@@ -6,8 +6,9 @@ Template créatif haut de gamme (style studio digital premium, inspiré Active T
 
 - **Déployé sur Vercel** : `https://limen-studio-ckxa6ot2f-willematz-arts-projects.vercel.app`
 - **Scope Vercel** : `willematz-arts-projects`
-- **GitHub** : pas encore commité (à faire)
-- **Production alias** : pas encore promu (TODO : `vercel alias set <deploy-url> limen-studio.vercel.app`)
+- **Git local** : init le 2026-04-23, branche `main`, 1er commit `7dad2fc`
+- **GitHub** : pas encore pushé vers remote (à faire via MCP github ou `gh repo create` si installé)
+- **Production alias** : pas encore promu (TODO : `npx vercel alias set <deploy-url> limen-studio.vercel.app`)
 
 ## Stack
 
@@ -35,7 +36,7 @@ npm run lint       # next lint
 
 ## TODO reprise
 
-1. Promouvoir vers URL propre : `vercel alias set <current-deploy> limen-studio.vercel.app`
-2. Commit initial + push GitHub (`gh repo create limen-studio --public --source=.`)
+1. Push vers GitHub : créer repo `willematz-art/limen-studio` via MCP github puis `git remote add origin ... && git push -u origin main`
+2. Promouvoir vers URL propre : `npx vercel alias set <current-deploy> limen-studio.vercel.app`
 3. Run `/ship-ready` pour audit complet avant de le marquer "prod"
 4. Documenter les variantes de couleur/mode sombre
