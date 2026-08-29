@@ -55,10 +55,10 @@ Aucune génération libre du produit. Chaîne obligatoire :
 
 ## 2. Références personnages
 
-→ **`BIBLE.md` §2.** Quatre planches à générer avant tout start frame : Maya look A, look B, look C, et Paula.
+→ **`BIBLE.md` §2.** Quatre planches à générer avant tout start frame : Maya look A, look B, look C, et Nora (la sœur cadette, 30 ans).
 La **vue 3/4** de chaque planche sert de start frame par défaut (angle le plus stable en image‑to‑video).
 
-Rappel : `REF-A` dans les prompts ci‑dessous = Maya, `REF-B` = Paula.
+Rappel : `REF-A` dans les prompts ci‑dessous = Maya, `REF-B` = Nora.
 
 > Sur les plans où le visage n'est pas net (dos, nuque, mains, contre‑jour, cadre coupé au menton), la référence
 > n'est pas nécessaire : c'est justement ce qui permet de couvrir 70 % du film sans risque de dérive.
@@ -95,12 +95,13 @@ shot on a phone, photorealistic, no faces visible.
 ```
 `CAM` fixe basse · `MOTION` moyen
 
-**05 · 1,70 s · KLING** (ou K‑I2V depuis REF‑B)
+**05 · 1,70 s · K‑I2V ← REF‑B**
 ```
-A woman sitting on the edge of a guest bed in the morning, wrapped in a beige throw blanket,
-framed from the chin down, shoulders slumped, flat cool morning light through a thin curtain,
-unmade bed, shot on a phone, photorealistic.
+A young woman sitting on the edge of a guest bed in the morning, wrapped in a beige throw
+blanket, long loose wavy dark blonde hair, shoulders slumped, flat cool morning light through
+a thin curtain, unmade bed, shot on a phone, photorealistic.
 ```
+> Ses **cheveux longs et lâchés** doivent être lisibles dès ce plan : c'est ce qui la distingue de sa sœur.
 `CAM` fixe · `MOTION` bas
 
 **06 · 1,40 s · KLING**
