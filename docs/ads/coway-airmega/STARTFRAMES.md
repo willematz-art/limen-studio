@@ -3,7 +3,11 @@
 Chaque prompt = **corps ci‑dessous + `[CAM]` + `[REAL]` + `[SKIN]` si visage/mains**, negative = `[NEG]`.
 Blocs dans `REALISME.md` §Les blocs fixes. Kit matière dans `BIBLE.md` §1.
 
-Toutes les images en **9:16, action dans la bande centrale 4:5** (les tiers haut et bas seront rognés).
+> ⚠️ **Correction de format.** Les **plates de décor** se génèrent en **3:2 horizontal** : une plate est une
+> référence, elle doit montrer toute la pièce. Voir `GENERATION.md`.
+> Les **start frames** restent en **9:16, action dans la bande centrale 4:5** (les tiers haut et bas seront
+> rognés au montage) — et s'obtiennent **par recadrage et extension verticale de la plate**, pas par nouvelle
+> génération. C'est ce qui fait sortir les 28 start frames du même jeu de 5 plates.
 
 Convention : `PL-*` = plate de décor · `REF-A` = Maya · `REF-B` = Nora.
 

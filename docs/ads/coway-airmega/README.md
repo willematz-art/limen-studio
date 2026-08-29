@@ -30,13 +30,14 @@ Dossier de production. Lire dans cet ordre :
 4. `KLING.md` — répartition IA / réel, méthode start frame, contraintes 9:16 → 4:5
 5. `BIBLE.md` — **personnages, décors, lumière** : à figer avant toute génération
 6. `MAISON.md` — **plan coté, base de données décor** · `NOMENCLATURE.md` — inventaire objet par objet
-7. `REALISME.md` — **les 8 tells d'une image IA et le correctif de chacun**, blocs de prompt fixes
-8. `STARTFRAMES.md` — **les 10 plates de décor + les 28 start frames**, prompt par prompt
-9. `PRODUCTION.md` — **conducteur 36 plans timecodé**, versions A et B, plan de sourcing TikTok
-10. `PROMPTS.md` — prompts d'**animation Kling**, plan par plan
-11. `SHOTLIST.md` — structure narrative, pacing (timecodes 30 s obsolètes)
-12. `SOURCING.md` — critères de sélection des rushes, graphismes
-13. `DELIVERY.md` — son, captions, specs d'export, QC avant envoi
+7. `GENERATION.md` — **les 6 prompts de décor assemblés, prêts à coller**
+8. `REALISME.md` — **les 8 tells d'une image IA et le correctif de chacun**, blocs de prompt fixes
+9. `STARTFRAMES.md` — **les 10 plates de décor + les 28 start frames**, prompt par prompt
+10. `PRODUCTION.md` — **conducteur 36 plans timecodé**, versions A et B, plan de sourcing TikTok
+11. `PROMPTS.md` — prompts d'**animation Kling**, plan par plan
+12. `SHOTLIST.md` — structure narrative, pacing (timecodes 30 s obsolètes)
+13. `SOURCING.md` — critères de sélection des rushes, graphismes
+14. `DELIVERY.md` — son, captions, specs d'export, QC avant envoi
 
 ---
 
