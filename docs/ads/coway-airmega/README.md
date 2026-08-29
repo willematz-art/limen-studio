@@ -13,7 +13,11 @@
 > 4. **Pas d'appareil physique, pas d'asset marque.** Plans produit générés depuis les photos de la fiche
 >    Amazon (start frame composite), B‑roll réel sourcé sur TikTok. Script respecté **mot pour mot**.
 >
-> Documents à jour : `TIMING.md` · `PRODUCT.md` · `KLING.md` · `BIBLE.md` · `PRODUCTION.md` · `PROMPTS.md`.
+> 5. **Plus de text‑to‑video.** Tous les plans passent en image‑to‑video depuis un start frame contrôlé :
+>    c'est la seule façon de tenir le niveau de réalisme exigé. Voir `REALISME.md`.
+>
+> Documents à jour : `TIMING.md` · `PRODUCT.md` · `KLING.md` · `BIBLE.md` · `REALISME.md` · `STARTFRAMES.md`
+> · `PRODUCTION.md` · `PROMPTS.md`.
 > `SHOTLIST.md` reste valable pour la **structure narrative et le pacing**, mais ses timecodes (calés sur 30 s)
 > sont à remplacer par ceux de `TIMING.md`.
 
@@ -25,11 +29,13 @@ Dossier de production. Lire dans cet ordre :
 3. `PRODUCT.md` — specs vérifiées de l'AP‑1512HH, features utilisables à l'écran
 4. `KLING.md` — répartition IA / réel, méthode start frame, contraintes 9:16 → 4:5
 5. `BIBLE.md` — **personnages, décors, lumière** : à figer avant toute génération
-6. `PRODUCTION.md` — **conducteur 36 plans timecodé**, versions A et B, plan de sourcing TikTok
-7. `PROMPTS.md` — **start frames + prompts d'animation Kling**, plan par plan
-8. `SHOTLIST.md` — structure narrative, pacing (timecodes 30 s obsolètes)
-9. `SOURCING.md` — critères de sélection des rushes, graphismes
-10. `DELIVERY.md` — son, captions, specs d'export, QC avant envoi
+6. `REALISME.md` — **les 8 tells d'une image IA et le correctif de chacun**, blocs de prompt fixes
+7. `STARTFRAMES.md` — **les 10 plates de décor + les 28 start frames**, prompt par prompt
+8. `PRODUCTION.md` — **conducteur 36 plans timecodé**, versions A et B, plan de sourcing TikTok
+9. `PROMPTS.md` — prompts d'**animation Kling**, plan par plan
+10. `SHOTLIST.md` — structure narrative, pacing (timecodes 30 s obsolètes)
+11. `SOURCING.md` — critères de sélection des rushes, graphismes
+12. `DELIVERY.md` — son, captions, specs d'export, QC avant envoi
 
 ---
 

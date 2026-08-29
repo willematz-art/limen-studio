@@ -101,6 +101,23 @@ Le contraste **cheveux attachés / cheveux lâchés** fait tout le travail de di
 les deux femmes en un quart de seconde, même en plan large, même de dos. C'est plus efficace qu'un changement
 de couleur — et ça préserve la parenté.
 
+**Référence validée** : la photo fournie (cuisine, sweat gris chiné, cheveux longs ondulés).
+→ **À enregistrer dans `assets/ref/nora_ref_01.jpg`.**
+
+**Phénotype relevé sur la référence** — ce qui est effectivement passé de la sœur aînée :
+```
+long wavy dark blonde hair, middle part, sun-lightened ends, visible frizz and flyaways at the crown,
+brown eyes, slightly hooded upper lid, pale lashes, fair skin with a warm undertone,
+heavy freckling across the nose and cheeks plus scattered small moles, one mole low on the left neck,
+light brown eyebrows, slightly sparse at the tails, the left one sitting marginally higher,
+straight narrow nose bridge with a rounded tip, fuller lips than her sister, softer rounder jaw,
+a small healing blemish on the chin, small gold ball studs, heather grey crewneck sweatshirt
+```
+
+Le test de la photo de famille passe : **taches de rousseur, arête du nez, sous‑ton de peau et caractère des
+sourcils** sont manifestement de la même famille ; **forme du visage, longueur et port des cheveux, iris plus
+foncé et absence de ridules** la distinguent nettement. Rien à corriger.
+
 **État dans la pub** : elle vient de se réveiller congestionnée. Cernes légers, rougeur autour des narines,
 cheveux défaits. Pas maquillée.
 
