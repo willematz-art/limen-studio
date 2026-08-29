@@ -110,6 +110,10 @@ un produit qui se téléporte dans la pièce casse la lecture immédiatement.
 Chaque prompt = corps ci‑dessous + `[CAM]` + `[REAL]` (voir `REALISME.md`). Negative = `[NEG]`.
 Kit matière (`BIBLE.md` §1) à recoller intégralement dans chacun.
 
+**Le contenu de chaque pièce est arrêté dans `NOMENCLATURE.md`.** Les prompts ci‑dessous en sont la mise en
+prose. La ligne `CONFORMITÉ` de chaque image liste les codes qui doivent apparaître : c'est la liste de contrôle
+à passer sur le rendu. Un objet en trop est aussi disqualifiant qu'un objet manquant.
+
 > ⚠️ La cuisine existe déjà : c'est le décor des deux photos de référence. **Toute image incluant la cuisine
 > doit être construite autour d'elle** — meubles shaker blancs, poignées barre noir mat, crédence métro blanche,
 > plan quartz blanc, gazinière et frigo inox avec distributeur d'eau, sol bois espresso foncé. Ce n'est pas une
@@ -137,8 +141,14 @@ water dispenser, a black knife block, a tea towel hanging unevenly over the oven
 LIGHT: late morning. Exposed for the living room, so the far window clips to pure white with no
 detail outside and the kitchen at the back sits a stop darker. The corner behind the sofa falls to
 near-black. A faint green cast bounces onto the left wall from the garden.
+A floor lamp with a matte black stand and a linen shade stands beside the sofa, its cable running
+along the skirting board. A walnut sideboard against the right wall of the dining area with an
+untidy pile of mail on it. Two of the six dining chairs are pulled out at an angle.
 FRAMING: eye level, slightly off-axis, the doorway edge intruding on the right of frame.
 ```
+`CONFORMITÉ` — SAL‑01→16 · SAM‑01→07 · CUI‑01→13 vus de loin. **Vérifier : SAL‑02 plaid tombé, SAL‑07 livre
+ouvert face contre table, SAL‑09 cadre de travers, SAL‑13 câble le long de la plinthe, CUI‑10 torchon de
+travers, SAM‑02 deux chaises en biais.**
 
 ### IMG‑2 · CHAMBRE 1 — confort et moderne, avec dressing et sdb
 Prise depuis la porte (`9,70 · 2,00`) regardant est.
@@ -155,8 +165,13 @@ shower behind glass and a double vanity in white quartz with matte black taps.
 LIGHT: heavy linen curtains drawn across the window on the far wall, so the room is dim and low
 contrast; a single thin hard line of daylight escapes at the edge of the curtain and falls across
 the floor. Exposed for the room, so that line clips to white. Visible noise in the shadows.
+In the far corner, a taupe armchair with a jumper thrown over its back. A warm grey wool rug runs
+under the bed. A white charging cable hangs from the right-hand nightstand down to the floor.
 FRAMING: from the doorway, slightly low, the door frame dark in the left foreground.
 ```
+`CONFORMITÉ` — CH1‑01→12 · DRE‑01→04 · SDP‑01→05 aperçus par leurs portes. **Vérifier : CH1‑02 literie rabattue
+d'un seul côté, CH1‑06 livre face contre bois, CH1‑07 câble qui pend, CH1‑11 pull sur le fauteuil,
+CH1‑12 rideaux tirés.**
 
 ### IMG‑3 · CHAMBRE 2 — simple, sans salle de bain
 Prise depuis la porte (`10,50 · 8,60`) regardant nord‑est.
@@ -170,8 +185,12 @@ no styling — a room that is only used a few times a year. A box of tissues on 
 one pulled out.
 LIGHT: north-facing window, so flat, cool, diffuse daylight with no direct sun anywhere in the
 room. Low contrast, slightly grey, noticeably colder than every other room in the house.
+A white-doored wardrobe with a matte black handle in the far right corner, and a small nightstand
+beside the bed with a box of tissues, one tissue pulled out.
 FRAMING: from the doorway, off-centre, the wardrobe edge cutting the left of frame.
 ```
+`CONFORMITÉ` — CH2‑01→08 et **rien d'autre**. Pas de tapis, pas de fauteuil, pas de plante, pas de second cadre.
+Si le modèle en ajoute, on refait : c'est le dépouillement de cette pièce qui fait croire que Nora est une invitée.
 
 ### IMG‑4 · SALLE DE BAIN COMMUNE
 Prise depuis la porte (`12,10 · 7,90`) regardant sud‑est.
@@ -188,6 +207,7 @@ white. Cool and even.
 FRAMING: from the doorway, wide lens, the door frame cutting the left edge, slight barrel
 distortion on the tiles.
 ```
+`CONFORMITÉ` — SDC‑01→07. **Aucune plante, aucune bougie, aucun panier assorti.**
 
 ### IMG‑5 · JARDIN AVANT, RUE ET VOISINAGE — vue depuis la porte d'entrée
 Prise depuis le seuil (`8,00 · −0,20`) regardant plein sud.
@@ -202,9 +222,11 @@ neighbourhood, not affluent, not run-down.
 LIGHT: late afternoon, sun low and behind the camera, so the houses opposite are lit and the
 foreground doorway is in deep shadow. Exposed for outside, so the door frame in the foreground
 falls to near-black.
+A garden hose coiled not quite neatly against the wall on the right, and a mailbox at the kerb.
 FRAMING: shot from just inside the doorway, the door frame forming a dark border on the left and
 top of frame, the path off-centre.
 ```
+`CONFORMITÉ` — EXT‑01→07 · ENT‑05 porte au premier plan.
 
 ### IMG‑6 · VUE DU DESSUS, SANS TOIT
 À générer **en dernier**, une fois IMG‑1 à IMG‑5 validées, pour qu'elle en hérite le contenu.
