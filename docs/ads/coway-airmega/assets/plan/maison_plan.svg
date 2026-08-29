@@ -1,0 +1,357 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1570" viewBox="0 0 1800 1570" font-family="Helvetica,Arial,sans-serif">
+<defs><pattern id="g" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="16" height="16" fill="#3d5638"/><circle cx="4" cy="5" r="1.2" fill="#48653f"/><circle cx="11" cy="11" r="1.2" fill="#354c30"/></pattern></defs>
+<rect width="1800" height="1570" fill="url(#g)"/>
+<rect x="-308.0" y="416.0" width="384.0" height="512.0" fill="#241f1a" stroke="#463c31" stroke-width="3"/>
+<text x="-116.0" y="697.6" fill="#6f6558" font-size="20" text-anchor="middle">VOISIN OUEST</text>
+<rect x="1426.4" y="448.0" width="384.0" height="480.0" fill="#241f1a" stroke="#463c31" stroke-width="3"/>
+<text x="1618.4" y="710.4" fill="#6f6558" font-size="20" text-anchor="middle">VOISIN EST</text>
+<rect x="568.8" y="249.60000000000002" width="384.0" height="102.4" fill="#3b3128" stroke="#57493a" stroke-width="2"/>
+<text x="760.8" y="304.0" fill="#8a7864" font-size="17" text-anchor="middle">TERRASSE BOIS</text>
+<text x="760.8" y="201.60000000000002" fill="#8fa37f" font-size="18" letter-spacing="2" text-anchor="middle">JARDIN ARRIÈRE — clôture bois 1,80 m</text>
+<rect x="0" y="1203.2" width="1800" height="16.0" fill="#494f57"/>
+<rect x="0" y="1219.2" width="1800" height="204.8" fill="#23262b"/>
+<rect x="0" y="1424.0" width="1800" height="16.0" fill="#494f57"/>
+<rect x="0" y="1318.6" width="52" height="6" fill="#c9a227" opacity="0.6"/>
+<rect x="110" y="1318.6" width="52" height="6" fill="#c9a227" opacity="0.6"/>
+<rect x="220" y="1318.6" width="52" height="6" fill="#c9a227" opacity="0.6"/>
+<rect x="330" y="1318.6" width="52" height="6" fill="#c9a227" opacity="0.6"/>
+<rect x="440" y="1318.6" width="52" height="6" fill="#c9a227" opacity="0.6"/>
+<rect x="550" y="1318.6" width="52" height="6" fill="#c9a227" opacity="0.6"/>
+<rect x="660" y="1318.6" width="52" height="6" fill="#c9a227" opacity="0.6"/>
+<rect x="770" y="1318.6" width="52" height="6" fill="#c9a227" opacity="0.6"/>
+<rect x="880" y="1318.6" width="52" height="6" fill="#c9a227" opacity="0.6"/>
+<rect x="990" y="1318.6" width="52" height="6" fill="#c9a227" opacity="0.6"/>
+<rect x="1100" y="1318.6" width="52" height="6" fill="#c9a227" opacity="0.6"/>
+<rect x="1210" y="1318.6" width="52" height="6" fill="#c9a227" opacity="0.6"/>
+<rect x="1320" y="1318.6" width="52" height="6" fill="#c9a227" opacity="0.6"/>
+<rect x="1430" y="1318.6" width="52" height="6" fill="#c9a227" opacity="0.6"/>
+<rect x="1540" y="1318.6" width="52" height="6" fill="#c9a227" opacity="0.6"/>
+<rect x="1650" y="1318.6" width="52" height="6" fill="#c9a227" opacity="0.6"/>
+<rect x="1760" y="1318.6" width="52" height="6" fill="#c9a227" opacity="0.6"/>
+<rect x="197.6" y="1219.2" width="275.2" height="102.4" rx="12" fill="#5c636c"/>
+<rect x="696.8" y="1219.2" width="275.2" height="102.4" rx="12" fill="#474d55"/>
+<rect x="1055.2" y="1334.4" width="275.2" height="102.4" rx="12" fill="#565d66"/>
+<rect x="-45.60000000000002" y="1334.4" width="275.2" height="102.4" rx="12" fill="#4c525a"/>
+<rect x="1087.2" y="1136.0" width="108.8" height="256.0" rx="10" fill="#4c525a"/>
+<rect x="69.6" y="1606.4" width="409.6" height="166.4" fill="#241f1a" stroke="#463c31" stroke-width="3"/>
+<text x="274.4" y="1523.2" fill="#796e60" font-size="19" text-anchor="middle">MAISON D'EN FACE</text>
+<rect x="530.4" y="1606.4" width="409.6" height="166.4" fill="#241f1a" stroke="#463c31" stroke-width="3"/>
+<text x="735.2" y="1523.2" fill="#796e60" font-size="19" text-anchor="middle">MAISON D'EN FACE</text>
+<rect x="991.2" y="1606.4" width="409.6" height="166.4" fill="#241f1a" stroke="#463c31" stroke-width="3"/>
+<text x="1196.0" y="1523.2" fill="#796e60" font-size="19" text-anchor="middle">MAISON D'EN FACE</text>
+<text x="760.8" y="1369.6" fill="#e0d3a5" font-size="25" letter-spacing="4" text-anchor="middle">MAPLE  STREET</text>
+<text x="760.8" y="1401.6" fill="#8b939e" font-size="16" letter-spacing="2" text-anchor="middle">2 voies · trafic fréquent · quartier propre et entretenu</text>
+<rect x="1042.4" y="1203.2" width="179.2" height="83.2" fill="#454a52"/>
+<text x="1132.0" y="1166.08" fill="#9aa2ad" font-size="15" text-anchor="middle">ALLÉE 2 VOITURES</text>
+<rect x="783.2" y="1120" width="57.6" height="83.2" fill="#5a606a"/>
+<text x="511.2" y="1185.28" fill="#a8bf95" font-size="18" letter-spacing="2" text-anchor="middle">JARDIN AVANT — pelouse tondue, 2 érables</text>
+<circle cx="204.0" cy="1155.2" r="54.4" fill="#2c4629" stroke="#213519" stroke-width="3"/>
+<circle cx="1324.0" cy="1155.2" r="54.4" fill="#2c4629" stroke="#213519" stroke-width="3"/>
+<circle cx="146.4" cy="640.0" r="89.6" fill="#2c4629" stroke="#213519" stroke-width="3"/>
+<circle cx="1413.6" cy="864.0" r="83.2" fill="#2c4629" stroke="#213519" stroke-width="3"/>
+<circle cx="428.0" cy="288.0" r="70.4" fill="#2c4629" stroke="#213519" stroke-width="3"/>
+<circle cx="1106.4" cy="288.0" r="70.4" fill="#2c4629" stroke="#213519" stroke-width="3"/>
+<rect x="300" y="736.0" width="460.8" height="384.0" fill="#6b4a2a"/>
+<rect x="300" y="390.4" width="268.8" height="345.6" fill="#5b4a32"/>
+<rect x="568.8" y="390.4" width="268.8" height="345.6" fill="#63472a"/>
+<rect x="760.8" y="889.6" width="153.59999999999997" height="230.4" fill="#4d4436"/>
+<rect x="760.8" y="736.0" width="153.59999999999997" height="153.6" fill="#443d32"/>
+<rect x="837.6" y="582.4" width="76.79999999999995" height="153.60000000000002" fill="#443d32"/>
+<rect x="914.4" y="851.2" width="307.20000000000005" height="268.8" fill="#5a3a3a"/>
+<rect x="914.4" y="736.0" width="115.20000000000005" height="115.19999999999999" fill="#4a3a2e"/>
+<rect x="1029.6" y="736.0" width="192.0" height="115.19999999999999" fill="#33454e"/>
+<rect x="914.4" y="659.2" width="153.60000000000002" height="76.80000000000001" fill="#3d3931"/>
+<rect x="914.4" y="582.4" width="153.60000000000002" height="76.80000000000001" fill="#443d32"/>
+<rect x="1068.0" y="582.4" width="153.60000000000002" height="153.60000000000002" fill="#33454e"/>
+<rect x="914.4" y="390.4" width="307.20000000000005" height="192.0" fill="#4e3f36"/>
+<line x1="760.8" y1="1120" x2="760.8" y2="736.0" stroke="#0d0f12" stroke-width="10"/>
+<line x1="760.8" y1="1120" x2="760.8" y2="736.0" stroke="#cfd4da" stroke-width="4"/>
+<line x1="914.4" y1="1120" x2="914.4" y2="582.4" stroke="#0d0f12" stroke-width="10"/>
+<line x1="914.4" y1="1120" x2="914.4" y2="582.4" stroke="#cfd4da" stroke-width="4"/>
+<line x1="300" y1="736.0" x2="607.2" y2="736.0" stroke="#0d0f12" stroke-width="10"/>
+<line x1="300" y1="736.0" x2="607.2" y2="736.0" stroke="#cfd4da" stroke-width="4"/>
+<line x1="780.0" y1="736.0" x2="837.6" y2="736.0" stroke="#0d0f12" stroke-width="10"/>
+<line x1="780.0" y1="736.0" x2="837.6" y2="736.0" stroke="#cfd4da" stroke-width="4"/>
+<line x1="568.8" y1="736.0" x2="568.8" y2="390.4" stroke="#0d0f12" stroke-width="10"/>
+<line x1="568.8" y1="736.0" x2="568.8" y2="390.4" stroke="#cfd4da" stroke-width="4"/>
+<line x1="760.8" y1="889.6" x2="914.4" y2="889.6" stroke="#0d0f12" stroke-width="10"/>
+<line x1="760.8" y1="889.6" x2="914.4" y2="889.6" stroke="#cfd4da" stroke-width="4"/>
+<line x1="914.4" y1="851.2" x2="1221.6" y2="851.2" stroke="#0d0f12" stroke-width="10"/>
+<line x1="914.4" y1="851.2" x2="1221.6" y2="851.2" stroke="#cfd4da" stroke-width="4"/>
+<line x1="1029.6" y1="851.2" x2="1029.6" y2="736.0" stroke="#0d0f12" stroke-width="10"/>
+<line x1="1029.6" y1="851.2" x2="1029.6" y2="736.0" stroke="#cfd4da" stroke-width="4"/>
+<line x1="914.4" y1="736.0" x2="1221.6" y2="736.0" stroke="#0d0f12" stroke-width="10"/>
+<line x1="914.4" y1="736.0" x2="1221.6" y2="736.0" stroke="#cfd4da" stroke-width="4"/>
+<line x1="1068.0" y1="736.0" x2="1068.0" y2="582.4" stroke="#0d0f12" stroke-width="10"/>
+<line x1="1068.0" y1="736.0" x2="1068.0" y2="582.4" stroke="#cfd4da" stroke-width="4"/>
+<line x1="914.4" y1="659.2" x2="1068.0" y2="659.2" stroke="#0d0f12" stroke-width="10"/>
+<line x1="914.4" y1="659.2" x2="1068.0" y2="659.2" stroke="#cfd4da" stroke-width="4"/>
+<line x1="914.4" y1="582.4" x2="1221.6" y2="582.4" stroke="#0d0f12" stroke-width="10"/>
+<line x1="914.4" y1="582.4" x2="1221.6" y2="582.4" stroke="#cfd4da" stroke-width="4"/>
+<line x1="837.6" y1="736.0" x2="837.6" y2="582.4" stroke="#0d0f12" stroke-width="10"/>
+<line x1="837.6" y1="736.0" x2="837.6" y2="582.4" stroke="#cfd4da" stroke-width="4"/>
+<rect x="300" y="390.4" width="921.6" height="729.6" fill="none" stroke="#0d0f12" stroke-width="20"/>
+<rect x="300" y="390.4" width="921.6" height="729.6" fill="none" stroke="#ffffff" stroke-width="10"/>
+<line x1="607.2" y1="736.0" x2="780.0" y2="736.0" stroke="#e8c07a" stroke-width="5" stroke-dasharray="12 8"/>
+<text x="693.6" y="727.0" fill="#e8c07a" font-size="13" text-anchor="middle">ouverture 2,70 m</text>
+<line x1="376.8" y1="1120" x2="492.0" y2="1120" stroke="#15181d" stroke-width="18"/>
+<line x1="376.8" y1="1120" x2="492.0" y2="1120" stroke="#7fd4ff" stroke-width="7"/>
+<text x="434.4" y="1102.0" fill="#7fd4ff" font-size="17" font-weight="bold" text-anchor="middle">F1</text>
+<line x1="588.0" y1="1120" x2="664.8" y2="1120" stroke="#15181d" stroke-width="18"/>
+<line x1="588.0" y1="1120" x2="664.8" y2="1120" stroke="#7fd4ff" stroke-width="7"/>
+<text x="670.4" y="1102.0" fill="#7fd4ff" font-size="17" font-weight="bold" text-anchor="middle">F2</text>
+<line x1="300" y1="966.4" x2="300" y2="851.2" stroke="#15181d" stroke-width="18"/>
+<line x1="300" y1="966.4" x2="300" y2="851.2" stroke="#7fd4ff" stroke-width="7"/>
+<text x="324.0" y="914.8" fill="#7fd4ff" font-size="17" font-weight="bold" text-anchor="middle">F3</text>
+<line x1="376.8" y1="390.4" x2="472.8" y2="390.4" stroke="#15181d" stroke-width="18"/>
+<line x1="376.8" y1="390.4" x2="472.8" y2="390.4" stroke="#7fd4ff" stroke-width="7"/>
+<text x="424.8" y="412.4" fill="#7fd4ff" font-size="17" font-weight="bold" text-anchor="middle">F4</text>
+<line x1="300" y1="620.8" x2="300" y2="544.0" stroke="#15181d" stroke-width="18"/>
+<line x1="300" y1="620.8" x2="300" y2="544.0" stroke="#7fd4ff" stroke-width="7"/>
+<text x="324.0" y="588.4" fill="#7fd4ff" font-size="17" font-weight="bold" text-anchor="middle">F5</text>
+<line x1="645.6" y1="390.4" x2="741.6" y2="390.4" stroke="#15181d" stroke-width="18"/>
+<line x1="645.6" y1="390.4" x2="741.6" y2="390.4" stroke="#7fd4ff" stroke-width="7"/>
+<text x="693.6" y="412.4" fill="#7fd4ff" font-size="17" font-weight="bold" text-anchor="middle">F6</text>
+<line x1="991.2" y1="1120" x2="1106.4" y2="1120" stroke="#15181d" stroke-width="18"/>
+<line x1="991.2" y1="1120" x2="1106.4" y2="1120" stroke="#7fd4ff" stroke-width="7"/>
+<text x="1048.8" y="1102.0" fill="#7fd4ff" font-size="17" font-weight="bold" text-anchor="middle">F7</text>
+<line x1="1221.6" y1="1043.2" x2="1221.6" y2="928.0" stroke="#15181d" stroke-width="18"/>
+<line x1="1221.6" y1="1043.2" x2="1221.6" y2="928.0" stroke="#7fd4ff" stroke-width="7"/>
+<text x="1195.6" y="991.6" fill="#7fd4ff" font-size="17" font-weight="bold" text-anchor="middle">F8</text>
+<line x1="1221.6" y1="697.6" x2="1221.6" y2="640.0" stroke="#15181d" stroke-width="18"/>
+<line x1="1221.6" y1="697.6" x2="1221.6" y2="640.0" stroke="#7fd4ff" stroke-width="7"/>
+<text x="1195.6" y="674.8" fill="#7fd4ff" font-size="17" font-weight="bold" text-anchor="middle">F9</text>
+<line x1="1029.6" y1="390.4" x2="1144.8" y2="390.4" stroke="#15181d" stroke-width="18"/>
+<line x1="1029.6" y1="390.4" x2="1144.8" y2="390.4" stroke="#7fd4ff" stroke-width="7"/>
+<text x="1087.2" y="412.4" fill="#7fd4ff" font-size="17" font-weight="bold" text-anchor="middle">F10</text>
+<line x1="1221.6" y1="825.6" x2="1221.6" y2="761.6" stroke="#15181d" stroke-width="18"/>
+<line x1="1221.6" y1="825.6" x2="1221.6" y2="761.6" stroke="#7fd4ff" stroke-width="7"/>
+<text x="1195.6" y="799.6" fill="#7fd4ff" font-size="17" font-weight="bold" text-anchor="middle">F11</text>
+<line x1="783.2" y1="1120" x2="840.8" y2="1120" stroke="#15181d" stroke-width="15"/>
+<line x1="783.2" y1="1120" x2="840.8" y2="1120" stroke="#e8c07a" stroke-width="6"/>
+<line x1="760.8" y1="1043.2" x2="760.8" y2="985.6" stroke="#15181d" stroke-width="15"/>
+<line x1="760.8" y1="1043.2" x2="760.8" y2="985.6" stroke="#e8c07a" stroke-width="6"/>
+<line x1="914.4" y1="1024.0" x2="914.4" y2="966.4" stroke="#15181d" stroke-width="15"/>
+<line x1="914.4" y1="1024.0" x2="914.4" y2="966.4" stroke="#e8c07a" stroke-width="6"/>
+<line x1="914.4" y1="832.0" x2="914.4" y2="774.4" stroke="#15181d" stroke-width="15"/>
+<line x1="914.4" y1="832.0" x2="914.4" y2="774.4" stroke="#e8c07a" stroke-width="6"/>
+<line x1="1029.6" y1="832.0" x2="1029.6" y2="774.4" stroke="#15181d" stroke-width="15"/>
+<line x1="1029.6" y1="832.0" x2="1029.6" y2="774.4" stroke="#e8c07a" stroke-width="6"/>
+<line x1="837.6" y1="704.0" x2="837.6" y2="646.4" stroke="#15181d" stroke-width="15"/>
+<line x1="837.6" y1="704.0" x2="837.6" y2="646.4" stroke="#e8c07a" stroke-width="6"/>
+<line x1="914.4" y1="716.8" x2="914.4" y2="678.4" stroke="#15181d" stroke-width="15"/>
+<line x1="914.4" y1="716.8" x2="914.4" y2="678.4" stroke="#e8c07a" stroke-width="6"/>
+<line x1="1068.0" y1="640.0" x2="1068.0" y2="595.2" stroke="#15181d" stroke-width="15"/>
+<line x1="1068.0" y1="640.0" x2="1068.0" y2="595.2" stroke="#e8c07a" stroke-width="6"/>
+<line x1="952.8" y1="582.4" x2="1010.4" y2="582.4" stroke="#15181d" stroke-width="15"/>
+<line x1="952.8" y1="582.4" x2="1010.4" y2="582.4" stroke="#e8c07a" stroke-width="6"/>
+<line x1="760.8" y1="844.8" x2="760.8" y2="787.2" stroke="#15181d" stroke-width="15"/>
+<line x1="760.8" y1="844.8" x2="760.8" y2="787.2" stroke="#e8c07a" stroke-width="6"/>
+<rect x="370.4" y="806.4" width="223.99999999999997" height="224.00000000000003" rx="4" fill="#5c4325" stroke="#7a5b36" stroke-width="2"/>
+<text x="482.4" y="1016.3199999999999" fill="#c6ad84" font-size="12" text-anchor="middle">tapis jute 3,5 × 3,5</text>
+<rect x="316.0" y="812.8" width="57.599999999999994" height="192.0" rx="3" fill="#948a7c" stroke="#bab0a0" stroke-width="2"/>
+<text x="344.8" y="915.2" fill="#241f1a" font-size="12" text-anchor="middle" transform="rotate(90 344.8 915.2)">CANAPÉ 3 PL.</text>
+<rect x="434.4" y="864.0" width="96.0" height="83.19999999999999" rx="3" fill="#4a3a2a" stroke="#7a6248" stroke-width="2"/>
+<text x="482.4" y="912.0" fill="#d9c8ab" font-size="12" text-anchor="middle">table basse</text>
+<rect x="703.2" y="806.4" width="48.0" height="134.40000000000003" rx="3" fill="#31231a" stroke="#5b4330" stroke-width="2"/>
+<text x="727.52" y="880.0" fill="#e6cfa8" font-size="12" text-anchor="middle" transform="rotate(90 727.52 880.0)">CONSOLE NOYER</text>
+<circle cx="719.2" cy="1033.6" r="28.8" fill="#2c4629" stroke="#5c8a4e" stroke-width="2"/>
+<text x="719.2" y="1080.32" fill="#93c47d" font-size="12" text-anchor="middle">figuier</text>
+<rect x="319.2" y="752.0" width="89.6" height="44.80000000000001" rx="3" fill="#382e24" stroke="#6a563f" stroke-width="2"/>
+<text x="364.0" y="779.52" fill="#d9c8ab" font-size="12" text-anchor="middle">meuble TV</text>
+<rect x="612.3199999999999" y="1070.08" width="28.16" height="28.16" rx="4" fill="#f4f2ee" stroke="#e0c07a" stroke-width="3"/>
+<circle cx="626.4" cy="1084.16" r="8.96" fill="none" stroke="#c9a86a" stroke-width="3"/>
+<text x="626.4" y="1046.4" fill="#ffdf9c" font-size="13" text-anchor="middle">AIRMEGA</text>
+<text x="626.4" y="1062.4" fill="#c9a86a" font-size="11" text-anchor="middle">pos. figée 5,10 · 0,55</text>
+<rect x="316.0" y="422.4" width="41.6" height="294.40000000000003" rx="3" fill="#c4bfb6" stroke="#8d95a1" stroke-width="2"/>
+<text x="336.48" y="569.6" fill="#2a2620" font-size="11" text-anchor="middle" transform="rotate(90 336.48 569.6)">PLAN · GAZINIÈRE · FRIGO</text>
+<rect x="376.8" y="406.4" width="153.60000000000002" height="44.80000000000007" rx="3" fill="#c4bfb6" stroke="#8d95a1" stroke-width="2"/>
+<text x="453.6" y="436.48" fill="#2a2620" font-size="12" text-anchor="middle">évier sous F4</text>
+<rect x="421.6" y="518.4" width="108.80000000000001" height="96.0" rx="3" fill="#dcd8d0" stroke="#8d95a1" stroke-width="2"/>
+<text x="476.0" y="576.0" fill="#241f1a" font-size="13" text-anchor="middle">ÎLOT</text>
+<rect x="632.8" y="512.0" width="147.2" height="121.60000000000002" rx="3" fill="#48331f" stroke="#7a6248" stroke-width="2"/>
+<text x="706.4" y="579.2" fill="#e6cfa8" font-size="13" text-anchor="middle">TABLE 6 PL.</text>
+<rect x="1016.8" y="876.8" width="153.60000000000002" height="153.6" rx="3" fill="#948a7c" stroke="#bab0a0" stroke-width="2"/>
+<text x="1093.6" y="960.0" fill="#241f1a" font-size="13" text-anchor="middle">LIT 160</text>
+<rect x="988.0" y="873.6" width="25.600000000000023" height="28.80000000000001" rx="3" fill="#382e24" stroke="#6a563f" stroke-width="2"/>
+<rect x="1173.6" y="873.6" width="25.600000000000023" height="28.80000000000001" rx="3" fill="#382e24" stroke="#6a563f" stroke-width="2"/>
+<rect x="927.2" y="934.4" width="41.59999999999991" height="115.19999999999999" rx="3" fill="#31231a" stroke="#5b4330" stroke-width="2"/>
+<text x="947.68" y="992.0" fill="#e6cfa8" font-size="11" text-anchor="middle" transform="rotate(90 947.68 992.0)">COMMODE</text>
+<rect x="1074.4" y="862.72" width="89.6" height="6.4" fill="#c9a86a"/>
+<text x="1122.4" y="871.6800000000001" fill="#c9a86a" font-size="11" text-anchor="middle">tableau</text>
+<rect x="924.0" y="758.4" width="96.0" height="25.600000000000023" rx="3" fill="#5a4a38" stroke="#8a7455" stroke-width="2"/>
+<text x="972.0" y="828.8" fill="#e6cfa8" font-size="11" text-anchor="middle">penderies + miroir</text>
+<rect x="1042.4" y="780.8" width="64.0" height="60.80000000000001" rx="3" fill="#4a6874" stroke="#8ab6c6" stroke-width="2"/>
+<text x="1074.4" y="816.0" fill="#e9f5fa" font-size="11" text-anchor="middle">DOUCHE</text>
+<rect x="1125.6" y="809.6" width="86.39999999999998" height="32.0" rx="3" fill="#c4bfb6" stroke="#8d95a1" stroke-width="2"/>
+<text x="1168.48" y="830.72" fill="#241f1a" font-size="11" text-anchor="middle">double vasque</text>
+<circle cx="1154.4" cy="784.0" r="12.16" fill="#c4bfb6" stroke="#8d95a1" stroke-width="2"/>
+<rect x="1154.4" y="672.0" width="57.60000000000002" height="54.39999999999998" rx="3" fill="#4a6874" stroke="#8ab6c6" stroke-width="2"/>
+<text x="1183.2" y="704.0" fill="#e9f5fa" font-size="11" text-anchor="middle">DOUCHE</text>
+<rect x="1077.6" y="697.6" width="60.799999999999955" height="28.799999999999955" rx="3" fill="#c4bfb6" stroke="#8d95a1" stroke-width="2"/>
+<text x="1107.6799999999998" y="716.8" fill="#241f1a" font-size="11" text-anchor="middle">lavabo</text>
+<circle cx="1096.8" cy="672.0" r="12.16" fill="#c4bfb6" stroke="#8d95a1" stroke-width="2"/>
+<text x="1125.6" y="675.2" fill="#dfe6ea" font-size="11" text-anchor="middle">WC</text>
+<rect x="1048.8" y="406.4" width="115.20000000000005" height="102.39999999999998" rx="3" fill="#948a7c" stroke="#bab0a0" stroke-width="2"/>
+<text x="1106.4" y="464.0" fill="#241f1a" font-size="13" text-anchor="middle">LIT 140</text>
+<rect x="940.0" y="422.4" width="38.39999999999998" height="89.60000000000002" rx="3" fill="#31231a" stroke="#5b4330" stroke-width="2"/>
+<text x="959.2" y="467.20000000000005" fill="#e6cfa8" font-size="11" text-anchor="middle" transform="rotate(90 959.2 467.20000000000005)">COMMODE</text>
+<text x="517.6" y="764.8" fill="#fff6e2" font-size="22" font-weight="bold" letter-spacing="1.5" text-anchor="middle">SALON</text>
+<text x="517.6" y="784.8" fill="#cdbfa4" font-size="14" text-anchor="middle">7,20 × 6,00 m — 43,2 m²</text>
+<text x="460.0" y="483.20000000000005" fill="#fff6e2" font-size="22" font-weight="bold" letter-spacing="1.5" text-anchor="middle">CUISINE</text>
+<text x="460.0" y="503.20000000000005" fill="#cdbfa4" font-size="14" text-anchor="middle">4,20 × 5,40 — 22,7 m²</text>
+<text x="703.2" y="457.6" fill="#fff6e2" font-size="22" font-weight="bold" letter-spacing="1.5" text-anchor="middle">SALLE À MANGER</text>
+<text x="703.2" y="477.6" fill="#cdbfa4" font-size="14" text-anchor="middle">4,20 × 5,40 — 22,7 m²</text>
+<text x="837.6" y="1084.8" fill="#fff6e2" font-size="17" font-weight="bold" letter-spacing="1.5" text-anchor="middle">ENTRÉE</text>
+<text x="837.6" y="1104.8" fill="#cdbfa4" font-size="12" text-anchor="middle">2,40 × 3,60</text>
+<text x="1068.0" y="1061.12" fill="#fff6e2" font-size="22" font-weight="bold" letter-spacing="1.5" text-anchor="middle">CHAMBRE 1</text>
+<text x="1068.0" y="1081.12" fill="#cdbfa4" font-size="14" text-anchor="middle">4,80 × 4,20 — 20,2 m² · confort et moderne</text>
+<text x="972.0" y="753.9200000000001" fill="#fff6e2" font-size="15" font-weight="bold" letter-spacing="1.5" text-anchor="middle">DRESSING</text>
+<text x="1125.6" y="753.9200000000001" fill="#fff6e2" font-size="15" font-weight="bold" letter-spacing="1.5" text-anchor="middle">SDB PRIVATIVE</text>
+<text x="991.2" y="707.2" fill="#fff6e2" font-size="14" font-weight="bold" letter-spacing="1.5" text-anchor="middle">CELLIER</text>
+<text x="1144.8" y="604.8" fill="#fff6e2" font-size="15" font-weight="bold" letter-spacing="1.5" text-anchor="middle">SDB COMMUNE</text>
+<text x="1068.0" y="521.6" fill="#fff6e2" font-size="22" font-weight="bold" letter-spacing="1.5" text-anchor="middle">CHAMBRE 2</text>
+<text x="1068.0" y="541.6" fill="#cdbfa4" font-size="14" text-anchor="middle">4,80 × 3,00 — 14,4 m² · simple, sans sdb</text>
+<text x="837.6" y="819.2" fill="#cdbfa4" font-size="14" text-anchor="middle" transform="rotate(-90 837.6 819.2)">COULOIR 1,20 m</text>
+<g transform="translate(402.4,1046.4) rotate(58)"><path d="M0,0 L-28,-52 L28,-52 Z" fill="#ff5f57" opacity="0.32"/><circle r="13" fill="#ff5f57"/></g>
+<text x="402.4" y="1051.4" fill="#15181d" font-size="14" font-weight="bold" text-anchor="middle">18</text>
+<g transform="translate(453.6,956.8) rotate(180)"><path d="M0,0 L-28,-52 L28,-52 Z" fill="#ff5f57" opacity="0.32"/><circle r="13" fill="#ff5f57"/></g>
+<text x="453.6" y="961.8" fill="#15181d" font-size="14" font-weight="bold" text-anchor="middle">11</text>
+<g transform="translate(517.6,969.6) rotate(146)"><path d="M0,0 L-28,-52 L28,-52 Z" fill="#ff5f57" opacity="0.32"/><circle r="13" fill="#ff5f57"/></g>
+<text x="517.6" y="974.6" fill="#15181d" font-size="14" font-weight="bold" text-anchor="middle">21</text>
+<g transform="translate(421.6,860.8) rotate(150)"><path d="M0,0 L-28,-52 L28,-52 Z" fill="#ff5f57" opacity="0.32"/><circle r="13" fill="#ff5f57"/></g>
+<text x="421.6" y="865.8" fill="#15181d" font-size="14" font-weight="bold" text-anchor="middle">34</text>
+<g transform="translate(453.6,768.0) rotate(168)"><path d="M0,0 L-28,-52 L28,-52 Z" fill="#ff5f57" opacity="0.32"/><circle r="13" fill="#ff5f57"/></g>
+<text x="453.6" y="773.0" fill="#15181d" font-size="14" font-weight="bold" text-anchor="middle">22</text>
+<g transform="translate(572.0,889.6) rotate(178)"><path d="M0,0 L-28,-52 L28,-52 Z" fill="#ff5f57" opacity="0.32"/><circle r="13" fill="#ff5f57"/></g>
+<text x="572.0" y="894.6" fill="#15181d" font-size="14" font-weight="bold" text-anchor="middle">02</text>
+<g transform="translate(658.4,896.0) rotate(266)"><path d="M0,0 L-28,-52 L28,-52 Z" fill="#ff5f57" opacity="0.32"/><circle r="13" fill="#ff5f57"/></g>
+<text x="658.4" y="901.0" fill="#15181d" font-size="14" font-weight="bold" text-anchor="middle">13</text>
+<g transform="translate(549.6,569.6) rotate(266)"><path d="M0,0 L-28,-52 L28,-52 Z" fill="#ff5f57" opacity="0.32"/><circle r="13" fill="#ff5f57"/></g>
+<text x="549.6" y="574.6" fill="#15181d" font-size="14" font-weight="bold" text-anchor="middle">08</text>
+<g transform="translate(949.6,555.52) rotate(44)"><path d="M0,0 L-28,-52 L28,-52 Z" fill="#ff5f57" opacity="0.32"/><circle r="13" fill="#ff5f57"/></g>
+<text x="949.6" y="560.52" fill="#15181d" font-size="14" font-weight="bold" text-anchor="middle">05</text>
+<g transform="translate(936.8,1040.0) rotate(88)"><path d="M0,0 L-28,-52 L28,-52 Z" fill="#ff5f57" opacity="0.32"/><circle r="13" fill="#ff5f57"/></g>
+<text x="936.8" y="1045.0" fill="#15181d" font-size="14" font-weight="bold" text-anchor="middle">16</text>
+<g transform="translate(936.8,889.6) rotate(122)"><path d="M0,0 L-28,-52 L28,-52 Z" fill="#ff5f57" opacity="0.32"/><circle r="13" fill="#ff5f57"/></g>
+<text x="936.8" y="894.6" fill="#15181d" font-size="14" font-weight="bold" text-anchor="middle">28</text>
+<line x1="300" y1="1146.88" x2="1221.6" y2="1146.88" stroke="#f0b429" stroke-width="2"/>
+<text x="760.8" y="1137.88" fill="#f0b429" font-size="19" text-anchor="middle">14,40 m</text>
+<line x1="1250.4" y1="1120" x2="1250.4" y2="390.4" stroke="#f0b429" stroke-width="2"/>
+<text x="1268.4" y="755.2" fill="#f0b429" font-size="19" text-anchor="middle" transform="rotate(-90 1268.4 755.2)">11,40 m</text>
+<rect x="0" y="0" width="288" height="1520" fill="#12151a" opacity="0.93"/>
+<text x="26" y="56" fill="#fff6e2" font-size="27" font-weight="bold">MAISON</text>
+<text x="26" y="86" fill="#fff6e2" font-size="27" font-weight="bold">PLAN COTÉ</text>
+<text x="26" y="118" fill="#c9a86a" font-size="14">Coway Airmega — base de données décor</text>
+<text x="26" y="158" fill="#a49a88" font-size="14">Plain-pied, 164 m² hors œuvre.</text>
+<text x="26" y="179" fill="#a49a88" font-size="14">Façade plein SUD sur Maple Street.</text>
+<text x="26" y="200" fill="#a49a88" font-size="14">Origine (0,0) = angle sud-ouest.</text>
+<text x="26" y="221" fill="#a49a88" font-size="14">Toute position en mètres depuis</text>
+<text x="26" y="242" fill="#a49a88" font-size="14">cette origine.</text>
+<text x="26" y="263" fill="#a49a88" font-size="14"></text>
+<text x="26" y="284" fill="#a49a88" font-size="14">Aucun objet ne se déplace d'un</text>
+<text x="26" y="305" fill="#a49a88" font-size="14">plan à l'autre. Ce document fait foi</text>
+<text x="26" y="326" fill="#a49a88" font-size="14">sur toute image générée.</text>
+<text x="26" y="392" fill="#fff6e2" font-size="17" font-weight="bold" letter-spacing="1">LÉGENDE</text>
+<rect x="26" y="412" width="30" height="9" rx="2" fill="#ffffff"/>
+<text x="68" y="422" fill="#cfc6b6" font-size="14">Murs extérieurs</text>
+<rect x="26" y="442" width="30" height="9" rx="2" fill="#cfd4da"/>
+<text x="68" y="452" fill="#cfc6b6" font-size="14">Cloisons</text>
+<rect x="26" y="472" width="30" height="9" rx="2" fill="#7fd4ff"/>
+<text x="68" y="482" fill="#cfc6b6" font-size="14">Fenêtres F1 → F11</text>
+<rect x="26" y="502" width="30" height="9" rx="2" fill="#e8c07a"/>
+<text x="68" y="512" fill="#cfc6b6" font-size="14">Portes</text>
+<rect x="26" y="532" width="30" height="9" rx="2" fill="#ff5f57"/>
+<text x="68" y="542" fill="#cfc6b6" font-size="14">Caméra + n° de plan</text>
+<rect x="26" y="562" width="30" height="9" rx="2" fill="#f4f2ee"/>
+<text x="68" y="572" fill="#cfc6b6" font-size="14">Airmega, position figée</text>
+<rect x="26" y="592" width="30" height="9" rx="2" fill="#f0b429"/>
+<text x="68" y="602" fill="#cfc6b6" font-size="14">Cotes</text>
+<text x="26" y="672" fill="#fff6e2" font-size="17" font-weight="bold" letter-spacing="1">LUMIÈRE</text>
+<text x="26" y="698" fill="#a49a88" font-size="13.5">F1 · sud — LA fenêtre.</text>
+<text x="26" y="718" fill="#a49a88" font-size="13.5">Rayon dur en fin d'après-midi</text>
+<text x="26" y="738" fill="#a49a88" font-size="13.5">(plan 18) et vue sur la rue</text>
+<text x="26" y="758" fill="#a49a88" font-size="13.5">(plan 11). Une seule ouverture</text>
+<text x="26" y="778" fill="#a49a88" font-size="13.5">pour les deux.</text>
+<text x="26" y="798" fill="#a49a88" font-size="13.5"></text>
+<text x="26" y="818" fill="#a49a88" font-size="13.5">F4 · nord — cuisine. Lumière</text>
+<text x="26" y="838" fill="#a49a88" font-size="13.5">douce et constante, jamais de</text>
+<text x="26" y="858" fill="#a49a88" font-size="13.5">soleil direct. C'est la lumière</text>
+<text x="26" y="878" fill="#a49a88" font-size="13.5">des deux photos de référence.</text>
+<text x="26" y="898" fill="#a49a88" font-size="13.5"></text>
+<text x="26" y="918" fill="#a49a88" font-size="13.5">F10 · nord — chambre 2. Plate et</text>
+<text x="26" y="938" fill="#a49a88" font-size="13.5">froide : c'est pour ça que Nora</text>
+<text x="26" y="958" fill="#a49a88" font-size="13.5">s'y réveille mal (plans 05-06).</text>
+<text x="26" y="978" fill="#a49a88" font-size="13.5"></text>
+<text x="26" y="998" fill="#a49a88" font-size="13.5">F7 / F8 · chambre 1. La pièce</text>
+<text x="26" y="1018" fill="#a49a88" font-size="13.5">pourrait être claire — les rideaux</text>
+<text x="26" y="1038" fill="#a49a88" font-size="13.5">lourds restent tirés. Le trait de</text>
+<text x="26" y="1058" fill="#a49a88" font-size="13.5">jour du plan 16 vient de F8.</text>
+<rect x="1300" y="0" width="500" height="1570" fill="#12151a" opacity="0.94"/>
+<g transform="translate(1550,110)"><circle r="54" fill="#1b1f25" stroke="#f0b429" stroke-width="2"/><path d="M0,-42 L12,10 L0,2 L-12,10 Z" fill="#f0b429"/><text y="-60" fill="#f0b429" font-size="25" font-weight="bold" text-anchor="middle">N</text></g>
+<text x="1550" y="200" fill="#cdbfa4" font-size="15" text-anchor="middle">façade plein SUD</text>
+<text x="1330" y="252" fill="#fff6e2" font-size="17" font-weight="bold" letter-spacing="1">OUVERTURES</text>
+<text x="1330" y="282" fill="#7fd4ff" font-size="14" font-weight="bold">F1</text>
+<text x="1370" y="282" fill="#f0b429" font-size="14">S</text>
+<text x="1398" y="282" fill="#b3aa99" font-size="13">salon — rayon dur + rue</text>
+<text x="1330" y="312" fill="#7fd4ff" font-size="14" font-weight="bold">F2</text>
+<text x="1370" y="312" fill="#f0b429" font-size="14">S</text>
+<text x="1398" y="312" fill="#b3aa99" font-size="13">salon — appoint</text>
+<text x="1330" y="342" fill="#7fd4ff" font-size="14" font-weight="bold">F3</text>
+<text x="1370" y="342" fill="#f0b429" font-size="14">O</text>
+<text x="1398" y="342" fill="#b3aa99" font-size="13">salon — fin de journée</text>
+<text x="1330" y="372" fill="#7fd4ff" font-size="14" font-weight="bold">F4</text>
+<text x="1370" y="372" fill="#f0b429" font-size="14">N</text>
+<text x="1398" y="372" fill="#b3aa99" font-size="13">cuisine, sur évier — doux</text>
+<text x="1330" y="402" fill="#7fd4ff" font-size="14" font-weight="bold">F5</text>
+<text x="1370" y="402" fill="#f0b429" font-size="14">O</text>
+<text x="1398" y="402" fill="#b3aa99" font-size="13">cuisine — appoint</text>
+<text x="1330" y="432" fill="#7fd4ff" font-size="14" font-weight="bold">F6</text>
+<text x="1370" y="432" fill="#f0b429" font-size="14">N</text>
+<text x="1398" y="432" fill="#b3aa99" font-size="13">SAM — porte-fenêtre jardin</text>
+<text x="1330" y="462" fill="#7fd4ff" font-size="14" font-weight="bold">F7</text>
+<text x="1370" y="462" fill="#f0b429" font-size="14">S</text>
+<text x="1398" y="462" fill="#b3aa99" font-size="13">chambre 1 — rideaux tirés</text>
+<text x="1330" y="492" fill="#7fd4ff" font-size="14" font-weight="bold">F8</text>
+<text x="1370" y="492" fill="#f0b429" font-size="14">E</text>
+<text x="1398" y="492" fill="#b3aa99" font-size="13">chambre 1 — trait du matin</text>
+<text x="1330" y="522" fill="#7fd4ff" font-size="14" font-weight="bold">F9</text>
+<text x="1370" y="522" fill="#f0b429" font-size="14">E</text>
+<text x="1398" y="522" fill="#b3aa99" font-size="13">sdb commune — dépoli</text>
+<text x="1330" y="552" fill="#7fd4ff" font-size="14" font-weight="bold">F10</text>
+<text x="1370" y="552" fill="#f0b429" font-size="14">N</text>
+<text x="1398" y="552" fill="#b3aa99" font-size="13">chambre 2 — plate, froide</text>
+<text x="1330" y="582" fill="#7fd4ff" font-size="14" font-weight="bold">F11</text>
+<text x="1370" y="582" fill="#f0b429" font-size="14">E</text>
+<text x="1398" y="582" fill="#b3aa99" font-size="13">sdb privative — haute</text>
+<text x="1330" y="648" fill="#fff6e2" font-size="17" font-weight="bold" letter-spacing="1">POSITIONS FIGÉES</text>
+<text x="1330" y="676" fill="#a49a88" font-size="13" font-family="monospace">Airmega  ......  5,10 · 0,55  (sol, mur sud)</text>
+<text x="1330" y="699" fill="#a49a88" font-size="13" font-family="monospace">Console noyer  ..  6,30→7,05 · 2,80→4,90</text>
+<text x="1330" y="722" fill="#a49a88" font-size="13" font-family="monospace">Canapé  .......  0,25→1,15 · 1,80→4,80</text>
+<text x="1330" y="745" fill="#a49a88" font-size="13" font-family="monospace">Figuier  ......  6,55 · 1,35  (Ø 0,90)</text>
+<text x="1330" y="768" fill="#a49a88" font-size="13" font-family="monospace">Table basse  ...  2,10→3,60 · 2,70→4,00</text>
+<text x="1330" y="791" fill="#a49a88" font-size="13" font-family="monospace">Tapis jute  ....  1,10→4,60 · 1,40→4,90</text>
+<text x="1330" y="814" fill="#a49a88" font-size="13" font-family="monospace">Îlot cuisine  ..  1,90→3,60 · 7,90→9,40</text>
+<text x="1330" y="837" fill="#a49a88" font-size="13" font-family="monospace">Lit 160 (ch.1)  .  11,20→13,60 · 1,40→3,80</text>
+<text x="1330" y="860" fill="#a49a88" font-size="13" font-family="monospace">Lit 140 (ch.2)  .  11,60→13,50 · 9,30→11,15</text>
+<text x="1330" y="912" fill="#fff6e2" font-size="17" font-weight="bold" letter-spacing="1">CAMÉRAS</text>
+<text x="1330" y="940" fill="#a49a88" font-size="13.5">02 salon, Maya de dos</text>
+<text x="1330" y="963" fill="#a49a88" font-size="13.5">05 chambre 2, Nora au réveil</text>
+<text x="1330" y="986" fill="#a49a88" font-size="13.5">08 cuisine (= photos de réf.)</text>
+<text x="1330" y="1009" fill="#a49a88" font-size="13.5">11 fenêtre F1 sur la rue</text>
+<text x="1330" y="1032" fill="#a49a88" font-size="13.5">13 salon, l'interrupt</text>
+<text x="1330" y="1055" fill="#a49a88" font-size="13.5">16 chambre 1, matin sombre</text>
+<text x="1330" y="1078" fill="#a49a88" font-size="13.5">18 le rayon — plan héros</text>
+<text x="1330" y="1101" fill="#a49a88" font-size="13.5">21 la révélation produit</text>
+<text x="1330" y="1124" fill="#a49a88" font-size="13.5">22 salon large</text>
+<text x="1330" y="1147" fill="#a49a88" font-size="13.5">28 chambre 1, nuit</text>
+<text x="1330" y="1170" fill="#a49a88" font-size="13.5">34 beauty shot final</text>
+<rect x="1330" y="1240" width="320" height="10" fill="#f0b429"/>
+<line x1="1494" y1="1232" x2="1494" y2="1258" stroke="#f0b429" stroke-width="2"/>
+<line x1="1558" y1="1232" x2="1558" y2="1258" stroke="#f0b429" stroke-width="2"/>
+<line x1="1622" y1="1232" x2="1622" y2="1258" stroke="#f0b429" stroke-width="2"/>
+<line x1="1686" y1="1232" x2="1686" y2="1258" stroke="#f0b429" stroke-width="2"/>
+<line x1="1750" y1="1232" x2="1750" y2="1258" stroke="#f0b429" stroke-width="2"/>
+<line x1="1814" y1="1232" x2="1814" y2="1258" stroke="#f0b429" stroke-width="2"/>
+<text x="1654.0" y="1282" fill="#f0b429" font-size="16" text-anchor="middle">5 mètres  (1 m = 64 px)</text>
+</svg>
