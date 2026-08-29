@@ -1,7 +1,10 @@
-# SOURCING — aucun clip IA
+# SOURCING — plans réels
 
-Règle unique : **tout plan livré doit provenir d'une caméra réelle ou d'un graphisme fait main (After Effects).**
-Aucune génération Kling / Runway / Sora / Veo / Pika dans le montage final.
+> ⚠️ **Périmètre révisé.** Le montage est désormais hybride : voir `KLING.md` pour la répartition IA / réel.
+> Ce document couvre les plans **réels** — ceux qu'aucune génération ne peut produire correctement.
+
+Les 6 plans qui doivent impérativement rester réels (`KLING.md` §2) : le doigt sur l'étagère, le chiffon +
+raccord poussière revenue, l'écran de téléphone, la macro du média filtrant, et surtout **le pré‑filtre encrassé**.
 
 ---
 

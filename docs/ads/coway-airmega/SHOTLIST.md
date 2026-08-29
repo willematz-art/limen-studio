@@ -1,5 +1,10 @@
 # SHOTLIST — Coway Airmega
 
+> ⚠️ **Timecodes obsolètes.** Ce découpage a été construit pour un format 30 s. Les VO livrées imposent ~61 s :
+> les timecodes réels sont dans `TIMING.md`, la répartition IA / réel dans `KLING.md`.
+> Ce qui reste valable ici : la **structure narrative**, l'ordre des beats, les règles de pacing et le sound design.
+
+
 Légende
 - `[CUT-30]` = ligne / plan supprimé dans la version 30 s, conservé dans la version longue.
 - `TX:` text overlay (en plus des captions permanentes).
@@ -103,7 +108,7 @@ mise au point depuis un premier plan flou. L'anneau lumineux s'allume.
 
 **0:23–0:25,5** — VO : *« It uses a true HEPA filtration system to capture things like dust, pollen, smoke, and
 allergens that you normally can't even see. »*
-Graphisme : vue éclatée des étages de filtration (pré‑filtre → charbon actif → **True HEPA**), des particules
+Graphisme : vue éclatée des **3** étages de filtration (pre‑filter → deodorization → **True HEPA**), des particules
 arrivent de la gauche et se font piéger couche par couche. **Intercaler 1 plan macro réel** du média filtrant
 (0,6 s) pour que ça ne devienne pas une pub en motion design.
 `TX:` `TRUE HEPA` + rangée d'icônes `DUST · POLLEN · SMOKE · ALLERGENS`
@@ -111,10 +116,11 @@ arrivent de la gauche et se font piéger couche par couche. **Intercaler 1 plan 
 
 **0:25,5–0:27,5** — VO : *« It monitors the air and changes the fan speed automatically depending on what it
 detects. »*
-Gros plan sur l'anneau lumineux : de la fumée de cuisson dérive dans le cadre → l'anneau vire **bleu → orange →
-rouge**, la ventilation monte. Overlay type UI avec un indice de qualité d'air qui grimpe puis redescend.
+Gros plan sur la **LED qualité d'air du bandeau de commandes** (petite pastille ronde à droite — le grand anneau
+frontal est décoratif et ne s'allume pas) : de la fumée de cuisson dérive dans le cadre → la LED change de couleur,
+la ventilation monte. Overlay type UI avec un indice de qualité d'air qui grimpe puis redescend.
 `TX:` `AUTO MODE` `SFX:` bip capteur + montée du ventilateur.
-> ⚠️ Vérifier le code couleur réel du modèle avant d'animer l'anneau.
+> ⚠️ Code couleur exact de la LED à confirmer sur l'unité réelle (voir `PRODUCT.md`).
 
 `[CUT-30]` VO : *« And it's quiet enough that I keep it running while I sleep. »* → version longue : chambre de
 nuit, seule la lueur de l'appareil, elle dort ; **le mix descend presque au silence**, c'est le son qui raconte.

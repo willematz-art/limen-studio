@@ -1,11 +1,29 @@
 # Coway Airmega — Storytelling Facebook Ad (Trial Task)
 
+> ## ⚠️ MISE À JOUR — VO reçues, plan révisé
+>
+> Les VO ont été livrées et mesurées (`TIMING.md`). Trois décisions du présent document sont **caduques** :
+>
+> 1. **La durée n'est plus une hypothèse : la pub fait ~61 s.** `body_h.mp3` = 61,47 s et contient le script
+>    intégral, hook compris. Le débat 30 s / 60 s de la §3 ci‑dessous est tranché par les fichiers.
+> 2. **Les clips IA sont désormais dans le périmètre**, sur décision assumée : montage hybride Kling + réel.
+>    La §2 ci‑dessous documente le risque, elle ne décrit plus le plan retenu. Voir `KLING.md`.
+> 3. **Filtration : 3 étages, pas 4**, et le grand anneau frontal ne change pas de couleur. Voir `PRODUCT.md`.
+>
+> Documents à jour : `TIMING.md` · `PRODUCT.md` · `KLING.md`.
+> `SHOTLIST.md` reste valable pour la **structure narrative et le pacing**, mais ses timecodes (calés sur 30 s)
+> sont à remplacer par ceux de `TIMING.md`.
+
+
 Dossier de production. Lire dans cet ordre :
 
 1. `README.md` (ce fichier) — analyse du brief, contraintes, décisions
-2. `SHOTLIST.md` — découpage plan par plan, timecodé, versions Hook 1 / Hook 2
-3. `SOURCING.md` — d'où vient chaque image (aucun clip IA), tournage perso, graphismes
-4. `DELIVERY.md` — son, captions, specs d'export, QC avant envoi
+2. `TIMING.md` — **mesures réelles des VO**, carte des pauses, timeline phrase par phrase
+3. `PRODUCT.md` — specs vérifiées de l'AP‑1512HH, features utilisables à l'écran
+4. `KLING.md` — répartition IA / réel, méthode start frame, contraintes 9:16 → 4:5
+5. `SHOTLIST.md` — structure narrative, pacing, versions Hook 1 / Hook 2
+6. `SOURCING.md` — d'où vient chaque image, tournage perso, graphismes
+7. `DELIVERY.md` — son, captions, specs d'export, QC avant envoi
 
 ---
 
