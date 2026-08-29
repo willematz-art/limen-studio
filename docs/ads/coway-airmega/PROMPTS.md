@@ -19,10 +19,12 @@ face drift, flickering, plastic skin, oversaturated, cartoon, 3d render, waterma
 camera shake, zoom in and out, duplicated objects
 ```
 
-**Bible visuelle** — à conserver identique sur tous les start frames :
-> Modern American suburban home, warm oak floors, off‑white walls, linen sofa, lived‑in but tidy.
-> Natural window light only. Shot on a phone, 28–35 mm equivalent, shallow depth of field, natural film grain,
-> neutral flat colour (no stylised grading), photorealistic, candid documentary feel.
+**Bible visuelle** → `BIBLE.md`. Le kit matière, les fiches personnages et les plates de décor s'y trouvent et
+doivent être recollés **littéralement** dans chaque prompt. Les prompts ci‑dessous en sont la forme abrégée :
+les compléter avec le kit matière avant génération.
+
+> Rappel du suffixe commun : `photorealistic, shot on a phone, 28mm, shallow depth of field,
+> natural film grain, candid documentary feel, 9:16 vertical.`
 
 **Étalonnage narratif** (au montage, pas dans les prompts) :
 `0 → 18,4 s` chaud et doré · `18,4 → 31,1 s` refroidi, −10 % saturation, ombres cyan · `31,1 s → fin` retour au chaud.
@@ -53,22 +55,10 @@ Aucune génération libre du produit. Chaîne obligatoire :
 
 ## 2. Références personnages
 
-Générer **une image de référence par personnage**, réutilisée comme start frame partout où le visage est net.
+→ **`BIBLE.md` §2.** Quatre planches à générer avant tout start frame : Maya look A, look B, look C, et Paula.
+La **vue 3/4** de chaque planche sert de start frame par défaut (angle le plus stable en image‑to‑video).
 
-**REF‑A — la narratrice**
-```
-Portrait of an American woman, 38 years old, shoulder-length dark brown hair slightly messy,
-no makeup, light freckles, grey cotton tee and open beige cardigan. Neutral expression, natural
-window light from the left, standing in a living room, shallow depth of field, shot on a phone,
-photorealistic, 9:16 vertical.
-```
-
-**REF‑B — la sœur**
-```
-Portrait of an American woman, 43 years old, blonde hair tied back, tired face, slight redness
-around the nose, wearing a soft grey sweatshirt, wrapped in a beige throw blanket. Flat morning
-light, guest bedroom background, shot on a phone, photorealistic, 9:16 vertical.
-```
+Rappel : `REF-A` dans les prompts ci‑dessous = Maya, `REF-B` = Paula.
 
 > Sur les plans où le visage n'est pas net (dos, nuque, mains, contre‑jour, cadre coupé au menton), la référence
 > n'est pas nécessaire : c'est justement ce qui permet de couvrir 70 % du film sans risque de dérive.
