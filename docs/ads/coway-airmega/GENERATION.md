@@ -135,6 +135,22 @@ plinthe · torchon de travers · deux chaises en biais.**
 
 ---
 
+## ✅ IMG‑1 livrée — bloc de cohérence pour les pièces suivantes
+
+Le salon, la salle à manger et la cuisine sont validés. **Coller ce bloc dans IMG‑2, IMG‑3, IMG‑4 et IMG‑5**,
+et joindre `plate_salon.jpg` en référence : c'est ce qui empêche les autres pièces de partir dans une autre maison.
+
+```
+CONSISTENCY WITH THE REFERENCE PHOTOGRAPH OF THIS HOUSE — keep all of this identical:
+wide-plank dark espresso hardwood floor with strong grain, matte finish; warm off-white walls with
+tall white skirting boards; a flat white ceiling with small round recessed downlights; window
+frames painted white with full-length sheer oatmeal linen curtains hung on slim matte black rods;
+matte black hardware throughout; dark walnut furniture; oatmeal linen and cream wool textiles with
+a single rust accent; soft, even, low-contrast daylight with the windows blown out to white.
+```
+
+---
+
 ## IMG‑2 · CHAMBRE 1 — confort et moderne — 3:2
 Depuis la porte (`9,70 · 2,00`), regard est.
 

@@ -17,6 +17,22 @@ son support. Positions issues de `maison_plan.png`.
 ## SALON — `SAL`
 17 plans sur 36. Le décor le plus important de la production.
 
+> ✅ **Décor livré et validé** (IMG‑1). Le tableau ci‑dessous a été **corrigé d'après l'image** : quand la photo
+> et la fiche divergeaient, c'est la photo qui a raison. → `assets/ref/plate_salon.jpg`
+
+### Constantes relevées sur IMG‑1 — à propager dans **toutes** les autres pièces
+
+| Élément | Ce qui est acté |
+|---|---|
+| Sol | lames larges, **bois brun espresso foncé**, veinage marqué, fini mat |
+| Murs | blanc cassé chaud, **plinthes blanches hautes** |
+| Plafond | blanc mat plat, **spots ronds encastrés** |
+| Fenêtres | cadre bois blanc, **doubles rideaux voile lin écru tombant au sol, tringle noir mat fine** |
+| Quincaillerie | noir mat partout |
+| Bois mobilier | **noyer foncé** pour les meubles, **chêne clair** pour la table de la salle à manger |
+| Textiles | lin oatmeal, laine crème, **un seul accent rouille** |
+| Lumière | douce, frontale, diffuse, **fenêtres cramées au blanc**, contraste faible |
+
 | Code | Objet | Position / support | Matière & finition | État |
 |---|---|---|---|---|
 | SAL‑01 | Canapé 3 places | `0,25→1,15` · `1,80→4,80` — mur ouest | lin oatmeal, pieds bois clair | coussin gauche enfoncé dans l'angle, assise droite marquée |
@@ -25,13 +41,13 @@ son support. Positions issues de `maison_plan.png`.
 | SAL‑04 | Tapis | `1,10→4,60` · `1,40→4,90` (3,50 × 3,50) | jute tressé naturel | un coin relevé côté console |
 | SAL‑05 | Table basse | `2,10→3,60` · `2,70→4,00` — H 0,40 | noyer massif mat | auréole de tasse sur le plateau |
 | SAL‑06 | Mug | sur SAL‑05 | grès crème émaillé | à moitié plein, posé hors centre |
-| SAL‑07 | Livres ×2 | sur SAL‑05 | — | un à couverture rouille à plat, **un ouvert face contre table** |
+| SAL‑07 | Livres ×2 | sur SAL‑05 | — | **empilés**, pas alignés, + un dessous de verre à côté du mug |
 | SAL‑08 | **Console** | `6,30→7,05` · `2,80→4,90` — H 0,80 | **noyer foncé mat** | LA surface poussiéreuse du film |
-| SAL‑09 | Cadre imprimé | mur est, au‑dessus de SAL‑08, centré `y 3,85` | chêne clair + verre | **légèrement de travers** vers la droite |
+| SAL‑09 | Grand cadre noir | **posé, appuyé contre le mur sur SAL‑08** — pas accroché | cadre noir large, verre | appuyé de guingois, jamais fixé |
 | SAL‑10 | Figuier lyre | `6,55 · 1,35` — Ø 0,90, H 1,70 | pot terracotta non émaillé | une feuille basse brunie à la pointe, terre sèche |
 | SAL‑11 | Meuble TV | `0,30→1,70` · `5,05→5,75` | noyer foncé | un tiroir pas tout à fait fermé |
 | SAL‑12 | Téléviseur 55" | sur SAL‑11 | noir mat | éteint, film de poussière sur le cadre bas |
-| SAL‑13 | Lampadaire | `2,05 · 5,40` — H 1,60 | pied noir mat, abat‑jour lin écru | **câble qui longe la plinthe** au lieu de passer derrière |
+| SAL‑13 | Lampadaire trépied | **derrière le canapé, près de la fenêtre ouest** | **trépied noir mat, grand abat‑jour tambour lin écru** | câble qui longe la plinthe |
 | SAL‑14 | Rideaux | F1 et F2 | lin écru **non doublé**, ne traîne pas au sol | F1 tiré à moitié côté ouest |
 | SAL‑15 | **AIRMEGA** | **`5,10 · 0,55`** — sol, mur sud | voir `PRODUCT.md` | **ne bouge jamais** |
 | SAL‑16 | Interrupteur + plinthes | près de la porte du couloir | blanc satiné | traces de doigts autour de l'interrupteur |
@@ -60,13 +76,13 @@ son support. Positions issues de `maison_plan.png`.
 
 | Code | Objet | Position / support | Matière & finition | État |
 |---|---|---|---|---|
-| SAM‑01 | Table 6 places | `5,20→7,50` · `7,60→9,50` — H 0,75 | chêne massif teinté moyen | — |
-| SAM‑02 | Chaises ×6 | autour de SAM‑01 | chêne + assise lin | **4 rangées, 2 tirées en biais** |
+| SAM‑01 | Table 6 places | `5,20→7,50` · `7,60→9,50` — H 0,75 | **chêne clair massif, piètement carré** | — |
+| SAM‑02 | Chaises ×6 | autour de SAM‑01 | **chêne clair, dossier à barreaux** | rangées, une légèrement de biais |
 | SAM‑03 | Buffet | `7,85→8,30` · `7,20→9,40` | noyer foncé | — |
 | SAM‑04 | Suspension | au‑dessus de SAM‑01 | métal noir mat | — |
 | SAM‑05 | Corbeille de fruits | sur SAM‑01 | céramique | hors centre, deux pommes |
 | SAM‑06 | Rideau | porte‑fenêtre F6 | lin écru | — |
-| SAM‑07 | Courrier | sur SAM‑03 | — | pile **pas d'équerre** |
+| SAM‑07 | Courrier | **sur le bout d'îlot en billot de la cuisine** | — | pile **pas d'équerre** |
 
 ## ENTRÉE — `ENT`
 
