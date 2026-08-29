@@ -56,7 +56,7 @@ Ne jamais superposer un overlay et une caption au même endroit du cadre.
 
 | Paramètre | Valeur |
 |---|---|
-| Ratio | **4:5** |
+| Ratio | **4:5** (rendus Kling et rushes TikTok générés/sourcés en 9:16 puis recadrés) |
 | Résolution | 1080 × 1350 |
 | Codec | H.264, profil High |
 | Débit | 10–12 Mb/s VBR 2 passes |
@@ -67,10 +67,8 @@ Ne jamais superposer un overlay et une caption au même endroit du cadre.
 
 Nommage :
 ```
-coway_airmega_hook1_4x5_30s.mp4
-coway_airmega_hook2_4x5_30s.mp4
-coway_airmega_hook1_4x5_60s.mp4   (bonus, script complet)
-coway_airmega_hook2_4x5_60s.mp4   (bonus, script complet)
+coway_airmega_hook1_4x5.mp4   (61,47 s)
+coway_airmega_hook2_4x5.mp4   (61,19 s)
 ```
 
 ---
@@ -78,8 +76,9 @@ coway_airmega_hook2_4x5_60s.mp4   (bonus, script complet)
 ## 4. QC avant envoi
 
 **Conformité au brief**
-- [ ] Aucun clip généré par IA dans le montage — vérification plan par plan.
-- [ ] 2 versions livrées, une par hook.
+- [ ] 2 versions livrées, une par hook. **Script respecté mot pour mot**, aucune coupe.
+- [ ] Produit identique sur les 11 plans générés : logo, bandeau, nombre de boutons, proportions de l'anneau.
+- [ ] Aucun filigrane TikTok résiduel.
 - [ ] 4:5, 1080 × 1350.
 - [ ] Produit absent avant la ligne de recommandation (version A) ; seulement teasé, jamais révélé, dans le hook 2.
 - [ ] Captions présentes du premier au dernier mot.
@@ -91,7 +90,8 @@ coway_airmega_hook2_4x5_60s.mp4   (bonus, script complet)
 - [ ] Les 3 premières secondes tiennent seules (test du scroll).
 - [ ] Aucun plan répété deux fois dans le montage.
 - [ ] Les deux pattern interrupts sont audibles ET visibles.
-- [ ] Étalonnage cohérent entre rushes perso, stock et assets produit (LUT commune + match manuel).
+- [ ] Étalonnage cohérent entre rendus Kling et rushes UGC (LUT commune + grain uniforme ~2 % + réduction de
+      netteté sur les clips TikTok).
 
 **Technique**
 - [ ] Master ~‑14 LUFS, true peak ‑1 dBTP.
@@ -105,11 +105,11 @@ coway_airmega_hook2_4x5_60s.mp4   (bonus, script complet)
 
 À écrire noir sur blanc plutôt que de laisser l'évaluateur le découvrir :
 
-1. **Zéro clip IA**, conformément au brief — préciser l'origine des rushes (tournage perso + stock sous licence +
-   assets produit).
-2. **La durée** : le script fait 210 mots (~60 s à débit direct‑response). Livraison en 30 s conformément à la spec,
-   en conservant tous les beats nommés dans les Editing Requirements ; versions longues du script complet fournies
-   en bonus.
+1. **La durée** : la VO fournie fait 61,47 s (`body_h.mp3`, script intégral, hook compris). Le script étant
+   respecté mot pour mot, la pub fait 61 s et non 30 s.
+2. **L'origine des plans** : montage hybride — plans générés (produit et atmosphère) + B‑roll UGC social.
+   Le brief demandait de ne pas utiliser de clips IA : le dire franchement plutôt que de le laisser découvrir.
 3. **La ligne de révélation** : les Editing Requirements citent *« That's how I found the Coway Airmega »*, absente
-   du script — le produit est donc introduit sur *« she recommended this purifier from Coway »*.
-4. **La voix off** si elle est synthétique, et **l'origine des assets produit** s'ils viennent de la marque.
+   du script — le produit est donc introduit sur *« she recommended this purifier from Coway »* (31,08 s).
+4. **Les claims affichés** : `99.999%` et `0.01 microns` viennent de la fiche produit. Aucune surface couverte ni
+   niveau sonore affiché, faute de source fiable.

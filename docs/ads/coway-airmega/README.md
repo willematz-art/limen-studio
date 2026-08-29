@@ -10,7 +10,10 @@
 >    La §2 ci‑dessous documente le risque, elle ne décrit plus le plan retenu. Voir `KLING.md`.
 > 3. **Filtration : 3 étages, pas 4**, et le grand anneau frontal ne change pas de couleur. Voir `PRODUCT.md`.
 >
-> Documents à jour : `TIMING.md` · `PRODUCT.md` · `KLING.md`.
+> 4. **Pas d'appareil physique, pas d'asset marque.** Plans produit générés depuis les photos de la fiche
+>    Amazon (start frame composite), B‑roll réel sourcé sur TikTok. Script respecté **mot pour mot**.
+>
+> Documents à jour : `TIMING.md` · `PRODUCT.md` · `KLING.md` · `PRODUCTION.md` · `PROMPTS.md`.
 > `SHOTLIST.md` reste valable pour la **structure narrative et le pacing**, mais ses timecodes (calés sur 30 s)
 > sont à remplacer par ceux de `TIMING.md`.
 
@@ -21,9 +24,11 @@ Dossier de production. Lire dans cet ordre :
 2. `TIMING.md` — **mesures réelles des VO**, carte des pauses, timeline phrase par phrase
 3. `PRODUCT.md` — specs vérifiées de l'AP‑1512HH, features utilisables à l'écran
 4. `KLING.md` — répartition IA / réel, méthode start frame, contraintes 9:16 → 4:5
-5. `SHOTLIST.md` — structure narrative, pacing, versions Hook 1 / Hook 2
-6. `SOURCING.md` — d'où vient chaque image, tournage perso, graphismes
-7. `DELIVERY.md` — son, captions, specs d'export, QC avant envoi
+5. `PRODUCTION.md` — **conducteur 36 plans timecodé**, versions A et B, plan de sourcing TikTok
+6. `PROMPTS.md` — **start frames + prompts d'animation Kling**, plan par plan
+7. `SHOTLIST.md` — structure narrative, pacing (timecodes 30 s obsolètes)
+8. `SOURCING.md` — critères de sélection des rushes, graphismes
+9. `DELIVERY.md` — son, captions, specs d'export, QC avant envoi
 
 ---
 
