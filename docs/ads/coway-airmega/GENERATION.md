@@ -30,12 +30,65 @@ watermark, text, people, person
 
 ---
 
+## IMG‑0 · NETTOYAGE DE LA PHOTO DE RÉFÉRENCE — la cuisine sans personnage
+
+> À faire **avant** IMG‑1. La photo de référence contient Maya : elle occulte une partie des meubles, du plan de
+> travail et du sol. On en extrait d'abord une **plate de cuisine propre**, qui devient la vérité matière de
+> toute la maison.
+>
+> ⚠️ Ce n'est **pas** IMG‑1. Le cadre de la référence est vertical et serré sur le personnage ; IMG‑1 est un plan
+> large depuis l'entrée. On ne passe pas de l'un à l'autre par simple édition : IMG‑0 sert de **référence
+> matière**, IMG‑1 est une nouvelle image qui s'y conforme.
+
+**Entrée : `maya_ref_01.jpg`. Mode : édition d'image.**
+
+```
+Remove the woman from this photograph completely and reconstruct what she was covering: the white
+shaker cabinets, the wall and backsplash behind her, the countertop and the dark hardwood floor
+where she was standing. Also remove any reflection of her in the stainless steel surfaces.
+
+Change nothing else at all. Keep the exact same camera position, focal length, framing, exposure
+and light as the original. Keep every cabinet, handle, tile, appliance and object exactly as it
+is: the white shaker cabinets with matte black bar handles, the white subway tile backsplash, the
+stainless gas range on the left with its black cast-iron grates, the black knife block on the
+counter, the stainless fridge with the water and ice dispenser on the right, the white quartz
+countertop, the dark espresso hardwood floor.
+
+An empty kitchen. No people, nobody in the room, no one in frame.
+Photorealistic, straight out of camera, no colour grading, no retouching, no restyling.
+```
+
+Negative :
+```
+person, people, human, woman, man, figure, silhouette, hands, face, reflection of a person,
+new furniture, restyled kitchen, different cabinets, different handles, added decoration,
+staged, catalogue photo, colour grading, retouched, hdr, oversaturated
+```
+
+**Générer deux versions :**
+1. **cadre identique** à la référence — c'est la preuve que rien n'a bougé ;
+2. **version élargie** (outpainting latéral et vers le bas) pour révéler l'îlot, l'évier sous la fenêtre nord et
+   le sol — c'est celle qui sert de référence matière à IMG‑1.
+
+**Contrôle :** superposer la version 1 et la référence. Si une poignée a changé de forme, si le nombre de
+carreaux a bougé, si le distributeur du frigo s'est déplacé — on refait. C'est la seule pièce dont on possède
+la vérité : il n'y a aucune raison de la perdre.
+
+→ enregistrer en `assets/ref/plate_cuisine.jpg`.
+
+---
+
 ## IMG‑1 · SALON + SALLE À MANGER + CUISINE — 3:2
 Depuis l'entrée (`8,40 · 1,00`), regard nord‑ouest. **L'image la plus importante de la production : 17 plans en dérivent.**
 
+**Entrée : `plate_cuisine.jpg` en référence matière.** Le modèle ne doit pas réinventer la cuisine du fond :
+il la reproduit d'après la plate.
+
 ```
-Wide interior of an open-plan American suburban ground floor, seen from the entrance hall looking
-north-west across the living room toward a dining area and, beyond it, a kitchen. Empty of people.
+Using the attached kitchen photograph as the exact reference for the kitchen at the back of the
+scene, generate a wide interior of an open-plan American suburban ground floor, seen from the
+entrance hall looking north-west across the living room toward a dining area and, beyond it, that
+same kitchen. Empty of people, nobody in frame.
 Dark espresso-stained hardwood floor throughout, warm off-white walls.
 
 LIVING ROOM in the foreground: a three-seat oatmeal linen sofa against the left wall, its left
@@ -78,6 +131,7 @@ Eye level, slightly off-axis, the doorway edge intruding on the right of frame. 
 Vérifier en priorité : **plaid tombé · livre ouvert face contre table · cadre de travers · câble le long de la
 plinthe · torchon de travers · deux chaises en biais.**
 **L'Airmega n'est PAS dans cette image** — il s'ajoute par composite, plus tard, uniquement après 31,08 s.
+**Aucun personnage** — les plates de décor sont toujours vides. Les personnages arrivent au stade start frame.
 
 ---
 
